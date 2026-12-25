@@ -6,21 +6,21 @@
   <p><b>A powerful wireless control suite that transforms your Android phone into a remote control for your Windows PC.</b></p>
   
   <p>
-    <a href="https://github.com/MIASMA777/Cortex-Control/releases/tag/V1.1" style="text-decoration:none;"><img src="https://img.shields.io/github/v/release/MIASMA777/Cortex?style=flat-square&color=6f42c1" alt="GitHub Release"></a>
-    <a href="https://github.com/MIASMA777/Cortex-Control/stargazers" style="text-decoration:none;"><img src="https://img.shields.io/github/stars/MIASMA777/Cortex?style=flat-square&color=e3b341" alt="GitHub Stars"></a>
-    <a href="LICENSE" style="text-decoration:none;"><img src="https://img.shields.io/github/license/MIASMA777/Cortex?style=flat-square&color=28a745" alt="License"></a>
+    <a href="https://github.com/Koremade667/Cortex-Control/releases/tag/V1.1" style="text-decoration:none;"><img src="https://img.shields.io/github/v/release/Koremade667/Cortex?style=flat-square&color=6f42c1" alt="GitHub Release"></a>
+    <a href="https://github.com/Koremade667/Cortex-Control/stargazers" style="text-decoration:none;"><img src="https://img.shields.io/github/stars/Koremade667/Cortex?style=flat-square&color=e3b341" alt="GitHub Stars"></a>
+    <a href="LICENSE" style="text-decoration:none;"><img src="https://img.shields.io/github/license/Koremade667/Cortex?style=flat-square&color=28a745" alt="License"></a>
     <a href="https://cortex-tan-theta.vercel.app" style="text-decoration:none;"><img src="https://img.shields.io/badge/Website-Live-brightgreen?style=flat-square" alt="Website"></a>
   </p>
   
   <table style="margin: 0 auto; border-collapse: collapse; border: none;">
     <tr>
       <td align="center" style="padding: 15px; border: none;">
-        <a href="https://github.com/MIASMA777/Cortex-Control/releases/tag/V1.1" style="text-decoration:none;">
+        <a href="https://github.com/koremade667/Cortex-Control/releases/tag/V1.1" style="text-decoration:none;">
           <img src="https://img.shields.io/badge/Download_for_PC-Windows-blue?style=for-the-badge&logo=windows" alt="Download for PC" width="200" style="border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.2);"/>
         </a>
       </td>
       <td align="center" style="padding: 15px; border: none;">
-        <a href="https://github.com/MIASMA777/Cortex-Control/releases/tag/V1.1" style="text-decoration:none;">
+        <a href="https://github.com/Koremade667/Cortex-Control/releases/tag/V1.1" style="text-decoration:none;">
           <img src="https://img.shields.io/badge/Download_for_Mobile-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Mobile" width="200" style="border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.2);"/>
         </a>
       </td>
@@ -139,7 +139,7 @@ Cortex delivers a seamless, premium remote control experience by leveraging a hi
 
 ### Quick Start
 
-1. **Download** the latest release from the [GitHub Releases Page](https://github.com/MIASMA777/Cortex-Control/releases/tag/V1.1).
+1. **Download** the latest release from the [GitHub Releases Page](https://github.com/Koremade667/Cortex-Control/releases/tag/V1.1).
    - Install `Cortex_Server_Setup_x.x.x.exe` on your PC.
    - Install `Cortex-vx.x.x.apk` on your phone.
 2. **Start the PC Server**
@@ -178,7 +178,7 @@ Join the community for updates, discussions, and help!
   <table style="margin: 0 auto; border-collapse: collapse; border: none;">
     <tr>
       <td align="center" style="padding: 15px; border: none;">
-        <a href="https://github.com/MIASMA777/Cortex/issues" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github" alt="GitHub Issues" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"/></a>
+        <a href="https://github.com/Koremade667/Cortex/issues" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github" alt="GitHub Issues" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"/></a>
       </td>
       <td align="center" style="padding: 15px; border: none;">
         <a href="mailto:miasma2github@mail.ru" style="text-decoration:none;"><img src="https://img.shields.io/badge/Email-Support-D14836?style=for-the-badge&logo=gmail" alt="Email Support" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"/></a>
@@ -197,7 +197,7 @@ If Cortex has been useful to you, consider supporting its development and connec
   <table style="margin: 0 auto; border-collapse: collapse; border: none;">
     <tr>
       <td align="center" style="padding: 15px; border: none;">
-        <a href="https://github.com/MIASMA777" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"/></a>
+        <a href="https://github.com/Koremade667" style="text-decoration:none;"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"/></a>
       </td>
       <td align="center" style="padding: 15px; border: none;">
         <a href="https://discord.com/users/1534901682222137494" style="text-decoration:none;"><img src="https://img.shields.io/badge/Discord-Add%20Friend-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"/></a>
@@ -213,8 +213,8 @@ If Cortex has been useful to you, consider supporting its development and connec
 A huge thank you to everyone who has helped improve Cortex! 
 
 <div align="center">
-  <a href="https://github.com/MIASMA777/Cortex/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=MIASMA777/Cortex" alt="Contributors" />
+  <a href="https://github.com/Koremade667/Cortex/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=Koremade667/Cortex" alt="Contributors" />
   </a>
 </div>
 
